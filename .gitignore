@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Swift / Xcode build outputs
+.build/
+DerivedData/
+build/
+*.app/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Node
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
